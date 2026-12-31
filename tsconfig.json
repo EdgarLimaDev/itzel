@@ -18,8 +18,12 @@
     "strict": true,
     "noUnusedLocals": true,
     "noUnusedParameters": true,
-    "noFallthroughCasesInSwitch": true
+    "noFallthroughCasesInSwitch": true,
+    "verbatimModuleSyntax": true
   },
-  "include": ["src"],
+  "include": [
+    "app",
+    ".react-router/types/**/*"
+  ],
   "references": [{ "path": "./tsconfig.node.json" }]
 }
